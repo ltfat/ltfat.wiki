@@ -1,6 +1,6 @@
 **Notes on Making LTFAT release**
 
-apt install bibtex2html python3
+apt install bibtex2html python3 lynx
 
 pip3 install docutils
 
